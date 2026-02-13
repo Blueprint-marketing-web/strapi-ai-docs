@@ -2380,6 +2380,76 @@
     yup "0.32.9"
     zod "3.25.67"
 
+"@strapi/admin@5.36.0":
+  version "5.36.0"
+  resolved "https://registry.yarnpkg.com/@strapi/admin/-/admin-5.36.0.tgz#b5f7bb3f22aa2b1681ea315be4ff05c796b5e320"
+  integrity sha512-kOl612kRyHdY9GdBgGic5NFfp3G59oEBRGZ+Am1iMztLYPx9Oyy47F51oeg4nzrg98BfCq7hJb+HIQJa24rHMw==
+  dependencies:
+    "@casl/ability" "6.5.0"
+    "@internationalized/date" "3.5.4"
+    "@radix-ui/react-context" "1.0.1"
+    "@radix-ui/react-toolbar" "1.0.4"
+    "@reduxjs/toolkit" "1.9.7"
+    "@strapi/design-system" "2.1.2"
+    "@strapi/icons" "2.1.2"
+    "@strapi/permissions" "5.36.0"
+    "@strapi/types" "5.36.0"
+    "@strapi/typescript-utils" "5.36.0"
+    "@strapi/utils" "5.36.0"
+    "@testing-library/dom" "10.4.1"
+    "@testing-library/react" "16.3.0"
+    "@testing-library/user-event" "14.6.1"
+    axios "1.12.2"
+    bcryptjs "2.4.3"
+    boxen "5.1.2"
+    chalk "^4.1.2"
+    codemirror5 "npm:codemirror@^5.65.11"
+    cross-env "^7.0.3"
+    date-fns "2.30.0"
+    execa "5.1.1"
+    fast-deep-equal "3.1.3"
+    formik "2.4.5"
+    fractional-indexing "3.2.0"
+    fs-extra "11.2.0"
+    highlight.js "^10.4.1"
+    immer "9.0.21"
+    inquirer "8.2.5"
+    invariant "^2.2.4"
+    is-localhost-ip "2.0.0"
+    json-logic-js "2.0.5"
+    jsonwebtoken "9.0.0"
+    koa "2.16.3"
+    koa-compose "4.1.0"
+    koa-passport "6.0.0"
+    koa-static "5.0.0"
+    koa2-ratelimit "^1.1.3"
+    lodash "4.17.21"
+    motion "12.23.24"
+    ora "5.4.1"
+    p-map "4.0.0"
+    passport-local "1.0.0"
+    pluralize "8.0.0"
+    punycode "2.3.1"
+    qs "6.14.1"
+    react-dnd "16.0.1"
+    react-dnd-html5-backend "16.0.1"
+    react-intl "6.6.2"
+    react-is "^18.2.0"
+    react-query "3.39.3"
+    react-redux "8.1.3"
+    react-select "5.8.0"
+    react-window "1.8.10"
+    rimraf "5.0.5"
+    sanitize-html "2.13.0"
+    scheduler "0.23.0"
+    semver "7.5.4"
+    sift "16.0.1"
+    sonner "2.0.7"
+    typescript "5.4.4"
+    use-context-selector "1.4.1"
+    yup "0.32.9"
+    zod "3.25.67"
+
 "@strapi/cloud-cli@5.31.3":
   version "5.31.3"
   resolved "https://registry.yarnpkg.com/@strapi/cloud-cli/-/cloud-cli-5.31.3.tgz#291ce819b60faddc01cc442f3a9936f0af66dcde"
@@ -2606,6 +2676,22 @@
     semver "7.5.4"
     umzug "3.8.1"
 
+"@strapi/database@5.36.0":
+  version "5.36.0"
+  resolved "https://registry.yarnpkg.com/@strapi/database/-/database-5.36.0.tgz#516fa32b1297de82043888a36f0e4801ebab1f63"
+  integrity sha512-bn1hHeIlGIjCnHtul+Szotz7BZHYC8ET8k1CZ8BL0WzaYhkCno0FsNssdOV70/u5ErzGDmjCvutWsDhMxLsn4Q==
+  dependencies:
+    "@paralleldrive/cuid2" "2.2.2"
+    "@strapi/utils" "5.36.0"
+    ajv "8.16.0"
+    date-fns "2.30.0"
+    debug "4.3.4"
+    fs-extra "11.2.0"
+    knex "3.0.1"
+    lodash "4.17.21"
+    semver "7.5.4"
+    umzug "3.8.1"
+
 "@strapi/design-system@2.0.1":
   version "2.0.1"
   resolved "https://registry.yarnpkg.com/@strapi/design-system/-/design-system-2.0.1.tgz#0b66cf32a34bc9440a51d2fbbf2188bc357d8454"
@@ -2633,6 +2719,37 @@
     "@radix-ui/react-tooltip" "1.0.7"
     "@radix-ui/react-use-callback-ref" "1.0.1"
     "@strapi/ui-primitives" "2.0.1"
+    "@uiw/react-codemirror" "4.22.2"
+    lodash "4.17.21"
+    react-remove-scroll "2.5.10"
+
+"@strapi/design-system@2.1.2":
+  version "2.1.2"
+  resolved "https://registry.yarnpkg.com/@strapi/design-system/-/design-system-2.1.2.tgz#cb40ce5bc4bce7d49c4ee2b1cef715c98cfa6566"
+  integrity sha512-0EFhstDnQeXC2wuxKdyguo/7l1kswfXvBq/mZYguzisiAqJ0QhCRHPuoTgVkkB59npAZEY7jSFMTb20XKa8jIg==
+  dependencies:
+    "@codemirror/lang-json" "6.0.1"
+    "@floating-ui/react-dom" "2.1.0"
+    "@internationalized/date" "3.5.4"
+    "@internationalized/number" "3.5.3"
+    "@radix-ui/react-accordion" "1.1.2"
+    "@radix-ui/react-alert-dialog" "1.0.5"
+    "@radix-ui/react-avatar" "1.0.4"
+    "@radix-ui/react-checkbox" "1.0.4"
+    "@radix-ui/react-dialog" "1.0.5"
+    "@radix-ui/react-dismissable-layer" "1.0.5"
+    "@radix-ui/react-dropdown-menu" "2.0.6"
+    "@radix-ui/react-focus-guards" "1.0.1"
+    "@radix-ui/react-focus-scope" "1.0.4"
+    "@radix-ui/react-popover" "1.0.7"
+    "@radix-ui/react-progress" "1.0.3"
+    "@radix-ui/react-radio-group" "1.1.3"
+    "@radix-ui/react-scroll-area" "1.0.5"
+    "@radix-ui/react-switch" "1.0.3"
+    "@radix-ui/react-tabs" "1.0.4"
+    "@radix-ui/react-tooltip" "1.0.7"
+    "@radix-ui/react-use-callback-ref" "1.0.1"
+    "@strapi/ui-primitives" "2.1.2"
     "@uiw/react-codemirror" "4.22.2"
     lodash "4.17.21"
     react-remove-scroll "2.5.10"
@@ -2691,12 +2808,25 @@
   resolved "https://registry.yarnpkg.com/@strapi/icons/-/icons-2.0.1.tgz#73af76cd21e0a0d8f784420d354eddaf2a768a59"
   integrity sha512-lB97LoIbl8vP5vFT6bnqz0ZzZ4TTHciv2nznVln5sX6cOeh6tVdmLQF9J139QN9l2Umbnp3digeZGnXqS8tgNQ==
 
+"@strapi/icons@2.1.2":
+  version "2.1.2"
+  resolved "https://registry.yarnpkg.com/@strapi/icons/-/icons-2.1.2.tgz#019cd6b62bd18f1827fad48dce15733892440013"
+  integrity sha512-RnVKuhO8gCWbpIjIs0Qfm0rmOLUrvmCR33AHHClwi7L5i9UwTqVG8ajRPVGptG2dC5vA6JCigsVPAS6yXjUTHQ==
+
 "@strapi/logger@5.31.3":
   version "5.31.3"
   resolved "https://registry.yarnpkg.com/@strapi/logger/-/logger-5.31.3.tgz#a2dd354c6697383a8d7d93845883b98a8f906471"
   integrity sha512-v6498hO3mi98cArSZUhRpELMqH/f4mqGEq/ozOGcA2JdssxQZ948bR2vwRpQS9vDFla61GiP0HnyWYyHZlVwzg==
   dependencies:
     lodash "4.17.21"
+    winston "3.10.0"
+
+"@strapi/logger@5.36.0":
+  version "5.36.0"
+  resolved "https://registry.yarnpkg.com/@strapi/logger/-/logger-5.36.0.tgz#3b09ad6eb6eb913b639a65b65352550e48365154"
+  integrity sha512-wt2TtQ8eEuQ528x2DdBalm5IAlibjtIGsjSf3eEycH/7p8+bSlORocVVJJea/0vL9tjjZENzJ+Y/9n9JMHuMuQ==
+  dependencies:
+    lodash "4.17.23"
     winston "3.10.0"
 
 "@strapi/openapi@5.31.3":
@@ -2719,46 +2849,57 @@
     qs "6.11.1"
     sift "16.0.1"
 
-"@strapi/plugin-documentation@^5.31.3":
-  version "5.31.3"
-  resolved "https://registry.yarnpkg.com/@strapi/plugin-documentation/-/plugin-documentation-5.31.3.tgz#bec4fc8e8c4d26eabd74cbb99de12bc61f03666c"
-  integrity sha512-TpEOZw0hVv1hI07mbDf+BdzQevv+tktOpSPYhcKl5p9m8qllrRy1I2EsKOrNf7r98nt/hvSGBdHXmskeEeeyKQ==
+"@strapi/permissions@5.36.0":
+  version "5.36.0"
+  resolved "https://registry.yarnpkg.com/@strapi/permissions/-/permissions-5.36.0.tgz#84879078baf93deb408137c904b7659ca4d7825c"
+  integrity sha512-EkvJI8X0zhY7Yh3RQ8MPUTxhiFrXUj10qHaBBYJBLSMqLf2/vQS7IJrGq+VDX5kGfvr3Dzz4J0qFlazAUq/U2w==
+  dependencies:
+    "@casl/ability" "6.5.0"
+    "@strapi/utils" "5.36.0"
+    lodash "4.17.21"
+    qs "6.14.1"
+    sift "16.0.1"
+
+"@strapi/plugin-documentation@^5.36.0":
+  version "5.36.0"
+  resolved "https://registry.yarnpkg.com/@strapi/plugin-documentation/-/plugin-documentation-5.36.0.tgz#196430b4c6dfd8dc41d0c8e9331d4407c9e6f8bb"
+  integrity sha512-bSocjTm58xboE/9iLWCiynAieGz0qpu288wSZHIx/thBNHO6KzqafoN90nutXTdnR5/CV3xwQVQJWscLFKFoHA==
   dependencies:
     "@reduxjs/toolkit" "1.9.7"
-    "@strapi/admin" "5.31.3"
-    "@strapi/design-system" "2.0.1"
-    "@strapi/icons" "2.0.1"
-    "@strapi/utils" "5.31.3"
+    "@strapi/admin" "5.36.0"
+    "@strapi/design-system" "2.1.2"
+    "@strapi/icons" "2.1.2"
+    "@strapi/utils" "5.36.0"
     bcryptjs "2.4.3"
     cheerio "^1.0.0"
     formik "2.4.5"
     fs-extra "11.2.0"
     immer "9.0.21"
     koa-static "^5.0.0"
-    lodash "4.17.21"
+    lodash "4.17.23"
     path-to-regexp "8.2.0"
     react-intl "6.6.2"
     swagger-ui-dist "4.19.0"
     yaml "1.10.2"
     yup "0.32.9"
 
-"@strapi/plugin-users-permissions@5.31.3":
-  version "5.31.3"
-  resolved "https://registry.yarnpkg.com/@strapi/plugin-users-permissions/-/plugin-users-permissions-5.31.3.tgz#8acd4a5065761758058709ea4ddd0ea6c6bc11a0"
-  integrity sha512-BPxWQa3rl3RWojwpGz0r6fhP1wt+qVJRLy2KRWsy6B9CXkb0meiyqKe/osTaodEmDzBUB7EG8suakGtrfVuTeQ==
+"@strapi/plugin-users-permissions@5.36.0":
+  version "5.36.0"
+  resolved "https://registry.yarnpkg.com/@strapi/plugin-users-permissions/-/plugin-users-permissions-5.36.0.tgz#272d9bd51fd0780fa757b0dd104eb38bf0c93d8f"
+  integrity sha512-GA9uJR/T/A+lNIDrm9JSmsBx5KVYexubPgVDQ4YuY1UZ7lLio+qLMZQSDy3XGcgrLTRKPCQAEQSDcoxXp9WngA==
   dependencies:
-    "@strapi/design-system" "2.0.1"
-    "@strapi/icons" "2.0.1"
-    "@strapi/utils" "5.31.3"
+    "@strapi/design-system" "2.1.2"
+    "@strapi/icons" "2.1.2"
+    "@strapi/utils" "5.36.0"
     bcryptjs "2.4.3"
     formik "2.4.5"
     grant "^5.4.8"
     immer "9.0.21"
     jsonwebtoken "9.0.0"
     jwk-to-pem "2.0.5"
-    koa "2.16.1"
+    koa "2.16.3"
     koa2-ratelimit "^1.1.3"
-    lodash "4.17.21"
+    lodash "4.17.23"
     prop-types "^15.8.1"
     purest "4.0.2"
     react-intl "6.6.2"
@@ -2782,6 +2923,14 @@
   integrity sha512-J3BRqOgGHAEuLfqceMcK/3cRZkPxESNIf6ZcI6PxqMd9H1Mpc+oo8c+vdgeY1pCvdENxTjGFBC+z6OPf6PaKrw==
   dependencies:
     "@strapi/utils" "5.31.3"
+    fs-extra "11.2.0"
+
+"@strapi/provider-upload-local@5.36.0":
+  version "5.36.0"
+  resolved "https://registry.yarnpkg.com/@strapi/provider-upload-local/-/provider-upload-local-5.36.0.tgz#a0ba84a1edc90fdbe53c2ababbc8293720006401"
+  integrity sha512-djsDh0i4J2XCamCa2qYcKYpLd6AnZArlDh5UCVLpuXBxoqo0DMlg2EGI+kTmwdg0CNR2VB2A+qH2U+EybFNlpw==
+  dependencies:
+    "@strapi/utils" "5.36.0"
     fs-extra "11.2.0"
 
 "@strapi/review-workflows@5.31.3":
@@ -2893,6 +3042,28 @@
     typedoc-plugin-markdown "3.17.1"
     zod "3.25.67"
 
+"@strapi/types@5.36.0":
+  version "5.36.0"
+  resolved "https://registry.yarnpkg.com/@strapi/types/-/types-5.36.0.tgz#2c2fff1fd53881d0de6bbd4588b5f27b7d5826f4"
+  integrity sha512-UlwzWvKaJm0xryUNdweQokNIwfTxIpjaWAI7J26JIV5nv/YaEInTBrjA4grrwubYC3CZeogz+2TntxKdyHAzJA==
+  dependencies:
+    "@casl/ability" "6.5.0"
+    "@koa/cors" "5.0.0"
+    "@koa/router" "12.0.2"
+    "@strapi/database" "5.36.0"
+    "@strapi/logger" "5.36.0"
+    "@strapi/permissions" "5.36.0"
+    "@strapi/utils" "5.36.0"
+    commander "8.3.0"
+    json-logic-js "2.0.5"
+    koa "2.16.3"
+    koa-body "6.0.1"
+    node-schedule "2.1.1"
+    typedoc "0.25.10"
+    typedoc-github-wiki-theme "1.1.0"
+    typedoc-plugin-markdown "3.17.1"
+    zod "3.25.67"
+
 "@strapi/typescript-utils@5.31.3":
   version "5.31.3"
   resolved "https://registry.yarnpkg.com/@strapi/typescript-utils/-/typescript-utils-5.31.3.tgz#6a14cb355fb7c2ad3f373c54d788a4ec48efa60f"
@@ -2905,10 +3076,49 @@
     prettier "3.3.3"
     typescript "5.4.4"
 
+"@strapi/typescript-utils@5.36.0":
+  version "5.36.0"
+  resolved "https://registry.yarnpkg.com/@strapi/typescript-utils/-/typescript-utils-5.36.0.tgz#83ae79b5f4f5920d6999d2241d5f2384c417c284"
+  integrity sha512-pPLZqziZ5MbncsNdusWrQGGybijXkMM6mhh2yoWj6gOwoZ93+1uYauP3PlrzMeMkznmivw5RHB9vmF/k+kYKpg==
+  dependencies:
+    chalk "4.1.2"
+    cli-table3 "0.6.5"
+    fs-extra "11.2.0"
+    lodash "4.17.23"
+    prettier "3.3.3"
+    typescript "5.4.4"
+
 "@strapi/ui-primitives@2.0.1":
   version "2.0.1"
   resolved "https://registry.yarnpkg.com/@strapi/ui-primitives/-/ui-primitives-2.0.1.tgz#48304158d7b6d6751453100025dff080f1cee382"
   integrity sha512-WfdTaDOJ7hFGp7+fcaTdqBF+evOGiqND3I/ajZHzjGDBiasQlCVsbJwZ6VztxRKhgC+XaiOB1m2CxIzn6ilm6w==
+  dependencies:
+    "@radix-ui/number" "1.0.1"
+    "@radix-ui/primitive" "1.0.1"
+    "@radix-ui/react-collection" "1.0.3"
+    "@radix-ui/react-compose-refs" "1.0.1"
+    "@radix-ui/react-context" "1.0.1"
+    "@radix-ui/react-direction" "1.0.1"
+    "@radix-ui/react-dismissable-layer" "1.0.5"
+    "@radix-ui/react-focus-guards" "1.0.1"
+    "@radix-ui/react-focus-scope" "1.0.4"
+    "@radix-ui/react-id" "1.0.1"
+    "@radix-ui/react-popper" "1.1.3"
+    "@radix-ui/react-portal" "1.0.4"
+    "@radix-ui/react-primitive" "1.0.3"
+    "@radix-ui/react-slot" "1.0.2"
+    "@radix-ui/react-use-controllable-state" "1.0.1"
+    "@radix-ui/react-use-layout-effect" "1.0.1"
+    "@radix-ui/react-use-previous" "1.0.1"
+    "@radix-ui/react-visually-hidden" "1.0.3"
+    "@tanstack/react-virtual" "^3.10.8"
+    aria-hidden "1.2.4"
+    react-remove-scroll "2.5.10"
+
+"@strapi/ui-primitives@2.1.2":
+  version "2.1.2"
+  resolved "https://registry.yarnpkg.com/@strapi/ui-primitives/-/ui-primitives-2.1.2.tgz#9451307e41c7bad9cd33115f156b1cf10846eb27"
+  integrity sha512-9PLnqJjWBSFlWmZdz0zLcgOhda6tIF/6tu8ZoX7JudlAg9gv8KElEHR0ZbACuH/+b+8BBpQ5fU7rcnMJyK6lJg==
   dependencies:
     "@radix-ui/number" "1.0.1"
     "@radix-ui/primitive" "1.0.1"
@@ -2969,6 +3179,22 @@
   version "5.31.3"
   resolved "https://registry.yarnpkg.com/@strapi/utils/-/utils-5.31.3.tgz#88c0852e2b81052fff41484b16cee274a94e5d0e"
   integrity sha512-pfPBUhsvhmULcBHMtFUmaEXU/q4Tsb/qaUckPIjGu+1si00PcYiHPD6tfjs6Uldfa5RtOkiRz7MZCZmWVm7hIA==
+  dependencies:
+    "@sindresorhus/slugify" "1.1.0"
+    date-fns "2.30.0"
+    execa "5.1.1"
+    http-errors "2.0.0"
+    lodash "4.17.21"
+    node-machine-id "1.1.12"
+    p-map "4.0.0"
+    preferred-pm "3.1.2"
+    yup "0.32.9"
+    zod "3.25.67"
+
+"@strapi/utils@5.36.0":
+  version "5.36.0"
+  resolved "https://registry.yarnpkg.com/@strapi/utils/-/utils-5.36.0.tgz#b05cf5a25fcf874da94848ee2a0b08331f51ea97"
+  integrity sha512-/2cNbboWZolwz6UI5MwrDc3f8hbBqbtdk+sjATR488ugedG1XQdlLWlYVUzWW/kK42bqqFwgJvRyroBUveWIrg==
   dependencies:
     "@sindresorhus/slugify" "1.1.0"
     date-fns "2.30.0"
@@ -3102,7 +3328,7 @@
     lz-string "^1.5.0"
     pretty-format "^27.0.2"
 
-"@testing-library/dom@^10.0.0":
+"@testing-library/dom@10.4.1", "@testing-library/dom@^10.0.0":
   version "10.4.1"
   resolved "https://registry.yarnpkg.com/@testing-library/dom/-/dom-10.4.1.tgz#d444f8a889e9a46e9a3b4f3b88e0fcb3efb6cf95"
   integrity sha512-o4PXJQidqJl82ckFaXUeoAW+XysPLauYI43Abki5hABd853iMhitooc6znOnczgbTYmEP6U6/y1ZyKAIsvMKGg==
@@ -3125,10 +3351,22 @@
     "@testing-library/dom" "^10.0.0"
     "@types/react-dom" "^18.0.0"
 
+"@testing-library/react@16.3.0":
+  version "16.3.0"
+  resolved "https://registry.yarnpkg.com/@testing-library/react/-/react-16.3.0.tgz#3a85bb9bdebf180cd76dba16454e242564d598a6"
+  integrity sha512-kFSyxiEDwv1WLl2fgsq6pPBbw5aWKrsY2/noi1Id0TK0UParSF62oFQFGHXIyaG4pp2tEub/Zlel+fjjZILDsw==
+  dependencies:
+    "@babel/runtime" "^7.12.5"
+
 "@testing-library/user-event@14.5.2":
   version "14.5.2"
   resolved "https://registry.yarnpkg.com/@testing-library/user-event/-/user-event-14.5.2.tgz#db7257d727c891905947bd1c1a99da20e03c2ebd"
   integrity sha512-YAh82Wh4TIrxYLmfGcixwD18oIjyC1pFQC2Y01F2lzV2HTMiYrI0nze0FD0ocB//CKS/7jIUgae+adPqxK5yCQ==
+
+"@testing-library/user-event@14.6.1":
+  version "14.6.1"
+  resolved "https://registry.yarnpkg.com/@testing-library/user-event/-/user-event-14.6.1.tgz#13e09a32d7a8b7060fe38304788ebf4197cd2149"
+  integrity sha512-vq7fv0rnt+QTXgPxr5Hjc210p6YKq2kmdziLgnsZGgLJ9e6VAShx1pACLuRjd/AS/sr7phAR58OIIpf0LlmQNw==
 
 "@tokenizer/inflate@^0.2.7":
   version "0.2.7"
@@ -7583,6 +7821,35 @@ koa@2.16.1:
     type-is "^1.6.16"
     vary "^1.1.2"
 
+koa@2.16.3:
+  version "2.16.3"
+  resolved "https://registry.yarnpkg.com/koa/-/koa-2.16.3.tgz#dd3a250472862cf7a3ef6e25bf325cc9db620ab5"
+  integrity sha512-zPPuIt+ku1iCpFBRwseMcPYQ1cJL8l60rSmKeOuGfOXyE6YnTBmf2aEFNL2HQGrD0cPcLO/t+v9RTgC+fwEh/g==
+  dependencies:
+    accepts "^1.3.5"
+    cache-content-type "^1.0.0"
+    content-disposition "~0.5.2"
+    content-type "^1.0.4"
+    cookies "~0.9.0"
+    debug "^4.3.2"
+    delegates "^1.0.0"
+    depd "^2.0.0"
+    destroy "^1.0.4"
+    encodeurl "^1.0.2"
+    escape-html "^1.0.3"
+    fresh "~0.5.2"
+    http-assert "^1.3.0"
+    http-errors "^1.6.3"
+    is-generator-function "^1.0.7"
+    koa-compose "^4.1.0"
+    koa-convert "^2.0.0"
+    on-finished "^2.3.0"
+    only "~0.0.2"
+    parseurl "^1.3.2"
+    statuses "^1.5.0"
+    type-is "^1.6.16"
+    vary "^1.1.2"
+
 kuler@^2.0.0:
   version "2.0.0"
   resolved "https://registry.yarnpkg.com/kuler/-/kuler-2.0.0.tgz#e2c570a3800388fb44407e851531c1d670b061b3"
@@ -7825,10 +8092,15 @@ lodash.isplainobject@4.0.6:
   resolved "https://registry.yarnpkg.com/lodash.isplainobject/-/lodash.isplainobject-4.0.6.tgz#7c526a52d89b45c45cc690b88163be0497f550cb"
   integrity sha512-oSXzaWypCMHkPC3NvBEaPHf0KsA5mvPrOPgQWDsbg8n7orZ290M0BmC/jgRZ4vcJ6DTAhjrsSYgdsW/F+MFOBA==
 
-lodash@4.17.21, lodash@^4.17.20, lodash@^4.17.21, lodash@^4.17.4:
+lodash@4.17.21:
   version "4.17.21"
   resolved "https://registry.yarnpkg.com/lodash/-/lodash-4.17.21.tgz#679591c564c3bffaae8454cf0b3df370c3d6911c"
   integrity sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==
+
+lodash@4.17.23, lodash@^4.17.20, lodash@^4.17.21, lodash@^4.17.4:
+  version "4.17.23"
+  resolved "https://registry.yarnpkg.com/lodash/-/lodash-4.17.23.tgz#f113b0378386103be4f6893388c73d0bde7f2c5a"
+  integrity sha512-LgVTMpQtIopCi79SJeDiP0TfWi5CNEc/L/aRdTh3yIvmZXTnheWpKjSZhnvMl8iXbC1tFg9gdHHDMLoV7CnG+w==
 
 log-symbols@^4.1.0:
   version "4.1.0"
@@ -9860,6 +10132,13 @@ qs@6.11.1:
   dependencies:
     side-channel "^1.0.4"
 
+qs@6.14.1:
+  version "6.14.1"
+  resolved "https://registry.yarnpkg.com/qs/-/qs-6.14.1.tgz#a41d85b9d3902f31d27861790506294881871159"
+  integrity sha512-4EK3+xJl8Ts67nLYNwqw/dsFVnCf+qR7RgXSK9jEEm9unao3njwMDdmsdvoKBKHzxd7tCYz5e5M+SnMjdtXGQQ==
+  dependencies:
+    side-channel "^1.1.0"
+
 qs@^6.10.3, qs@^6.11.0, qs@^6.14.0, qs@^6.5.2, qs@^6.9.6:
   version "6.14.0"
   resolved "https://registry.yarnpkg.com/qs/-/qs-6.14.0.tgz#c63fa40680d2c5c941412a0e899c89af60c0a930"
@@ -10870,6 +11149,11 @@ socks@^2.8.3:
   dependencies:
     ip-address "^10.0.1"
     smart-buffer "^4.2.0"
+
+sonner@2.0.7:
+  version "2.0.7"
+  resolved "https://registry.yarnpkg.com/sonner/-/sonner-2.0.7.tgz#810c1487a67ec3370126e0f400dfb9edddc3e4f6"
+  integrity sha512-W6ZN4p58k8aDKA4XPcx2hpIQXBRAgyiWVkYhT7CvK6D3iAu7xjvVyhQHg2/iaKJZ1XVJ4r7XuwGL+WGEK37i9w==
 
 sorted-array-functions@^1.3.0:
   version "1.3.0"
